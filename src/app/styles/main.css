@@ -1,0 +1,23 @@
+@font-face {
+  font-family: Inter;
+
+  src: url('../../shared/assets/fonts/Inter_24pt-Regular.ttf') format('truetype');
+}
+
+html {
+  font-size: 12px;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  color: #232323;
+  font-family: Inter;
+}
+
+.elps {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

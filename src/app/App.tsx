@@ -1,5 +1,7 @@
+import { AuthForm } from '@/widgets/AuthForm';
+
 export const App = () => {
-  return <p>Hello World</p>;
+  return <AuthForm />;
 };
 
 App.displayName = 'App';
